@@ -1,2 +1,2 @@
 # lab-git
-Repositorio para el Laboratorio 3 (Control de versiones con Git y GitHub) de la asignatura Cloud, HPC & Bio del Máster en Bioinformática.
+Repositorio para el Laboratorio 3 de la asignatura Computación en la Nube e Infraestructuras de Alto Rendimiento del Máster en Bioinformática.
